@@ -1,0 +1,11 @@
+name: Feature request
+description: Something you would like the package to do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want to do
+      description: The task you are trying to get done, not only the change you have in mind.
+    validations:
+      required: true
