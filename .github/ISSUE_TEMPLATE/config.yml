@@ -4,5 +4,5 @@ contact_links:
     url: https://cut.pro/en/help
     about: Credits, plans, connected accounts and anything about cut.pro itself.
   - name: Documentation
-    url: https://cut.pro/docs/api-reference
+    url: https://cut.pro/docs/reference
     about: Every model, parameter and error code of the API.
